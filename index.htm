@@ -1,12 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Page</title>
+    <title>Html page</title>
+    <style>
+        .brand {
+            background-color: lightgray;
+            color: darkblue;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+        }
+        #brand1,#brand4,#brand5,#brand6,#brand7,#brand8,#brand9 {
+            background-color: beige;
+            color: darkred;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Welcome</h1>
-    <p>This is a simple HTML page.</p>
+<div class="brand">
+    <h1>BMW</h1>
+    <p>BMW (Bayerische Motoren Werke AG) is a German manufacturer of luxury vehicles and motorcycles.</p>
+
+    <button onclick='document.getElementById("bmw").innerHTML = "BMW was founded in Germany and is famous for luxury performance cars."'>
+        More Info
+    </button>
+    <p id="bmw"></p>
+</div>
+<div class="brand">
+    <h1>Toyota</h1>
+    <p>Known for producing highly reliable, fuel-efficient cars with strong resale value.</p>
+
+    <button onclick='document.getElementById("toyota").innerHTML = "Toyota is the world largest automobile manufacturer."'>
+        More Info
+    </button>
+    <p id="toyota"></p>
+</div>
+<div class="brand">
+    <h1>Mercedes-Benz</h1>
+    <p>Renowned for luxury, advanced technology, and high safety standards.</p>
+    <button onclick='document.getElementById("mercedes").innerHTML = "Mercedes-Benz is known for premium luxury vehicles and safety innovations."'>
+        More Info
+    </button>
+    <p id="mercedes"></p>
+</div>
+<div id="brand4">
+    <h1>Tesla</h1>
+    <p>A leader in electric vehicles with cutting-edge battery technology.</p>
+    <button onclick='document.getElementById("tesla").innerHTML = "Tesla focuses on electric vehicles and autonomous driving."'>
+        More Info
+    </button>
+    <p id="tesla"></p>
+</div>
+<div id="brand5">
+    <h1>Honda</h1>
+    <p>Known for dependable cars and efficient engines.</p>
+    <button onclick='document.getElementById("honda").innerHTML = "Honda is famous for reliable cars and motorcycles."'>
+        More Info
+    </button>
+    <p id="honda"></p>
+</div>
+<div id="brand6">
+    <h1>Ford</h1>
+    <p>A historic brand recognized for powerful trucks and SUVs.</p>
+    <button onclick='document.getElementById("ford").innerHTML = "Ford is known for trucks like the F-150 and the Mustang sports car."'>
+        More Info
+    </button>
+
+    <p id="ford"></p>
+</div>
+<div id="brand7">
+    <h1>Hyundai</h1>
+    <p>Offers modern vehicles with good technology.</p>
+
+    <button onclick='document.getElementById("hyundai").innerHTML = "Hyundai is a South Korean brand known for value and technology."'>
+        More Info
+    </button>
+
+    <p id="hyundai"></p>
+</div>
+<div id="brand8">
+    <h1>Audi</h1>
+    <p>Known for elegant design and Quattro AWD systems.</p>
+    <button onclick='document.getElementById("audi").innerHTML = "Audi is a German luxury brand famous for Quattro technology."'>
+        More Info
+    </button>
+    <p id="audi"></p>
+</div>
+<div id="brand9">
+    <h1>Lamborghini</h1>
+    <p>Produces high-performance supercars.</p>
+
+    <button onclick='document.getElementById("lambo").innerHTML = "Lamborghini builds extreme high-performance Italian supercars."'>
+        More Info
+    </button>
+
+    <p id="lambo"></p>
+</div>
+<div id="brand1">
+    <h1>Volvo</h1>
+    <p>Famous for safety innovation and Scandinavian design.</p>
+    <button onclick='document.getElementById("volvo").innerHTML = "Volvo is globally known for safety innovations."'>
+        More Info
+    </button>
+    <p id="volvo"></p>
+</div>
 </body>
 </html>
